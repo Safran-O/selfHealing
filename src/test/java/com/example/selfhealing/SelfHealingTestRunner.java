@@ -112,6 +112,7 @@ public class SelfHealingTestRunner {
         Map<?, ?> responseBody = registerResponse.getBody();
 
         // Spring Boot Validation hatalarını listele
+        
         if (responseBody != null && responseBody.containsKey("errors")) {
             java.util.List<Map<String, Object>> errors = (java.util.List<Map<String, Object>>) responseBody
                     .get("errors");
