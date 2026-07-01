@@ -1,0 +1,3 @@
+username,password,securityQuestion,securityAnswer,email,phoneNumber,age
+testuser_1782905065263,secret123,What is the capital of Turkey?,Ankara,dummy_email,dummy_phoneNumber,123
+AdultUser1,passWord123,question,answer,adult@test.com,12345,19,1234567890123456
