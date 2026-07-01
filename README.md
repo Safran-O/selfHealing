@@ -10,7 +10,7 @@ Bu projede yer alan **Self-Healing (Kendi Kendini İyileştirme) Test Motoru**, 
 
 ---
 
-## 📁 Proje Yapısı
+## Proje Yapısı
 
 ```text
 ├── pom.xml                                   # Proje bağımlılıkları (Spring Boot, Validation, SpringDoc OpenAPI)
@@ -34,7 +34,7 @@ Bu projede yer alan **Self-Healing (Kendi Kendini İyileştirme) Test Motoru**, 
 
 ---
 
-## 🛠️ Kurulum ve Çalıştırma
+## Kurulum ve Çalıştırma
 
 ### Gereksinimler
 * Java 17 veya üzeri
@@ -52,7 +52,7 @@ mvn test
 
 ---
 
-## ⚡ Self-Healing Test Motoru Nasıl Çalışır?
+## Self-Healing Test Motoru Nasıl Çalışır?
 
 `SelfHealingTestRunner`, API test gövdelerini statik (hardcoded) olarak tanımlamak yerine şu akışı izler:
 
