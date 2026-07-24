@@ -27,7 +27,7 @@ public class RegistrationValidationTest {
         @Test
         public void testRegistrationFailsWhenAgeUnder18() {
                 RegistrationRequest request = new RegistrationRequest(
-                                "younguser", "passWord123", "question", "answer", "young@test.com", "12345", 17, "1234567890123456");
+                                "younguser", "passWord123", "question", "answer", "young@test.com", "12345", 17, "1234567890123456", "34000");
 
                 HttpHeaders headers = new HttpHeaders();
                 headers.setContentType(MediaType.APPLICATION_JSON);
@@ -44,7 +44,7 @@ public class RegistrationValidationTest {
         @Test
         public void testRegistrationFailsWhenAgeIsNull() {
                 RegistrationRequest request = new RegistrationRequest(
-                                "noageuser", "passWord123", "question", "answer", "noage@test.com", "12345", null, "1234567890123456");
+                                "noageuser", "passWord123", "question", "answer", "noage@test.com", "12345", null, "1234567890123456", "34000");
 
                 HttpHeaders headers = new HttpHeaders();
                 headers.setContentType(MediaType.APPLICATION_JSON);
@@ -62,7 +62,7 @@ public class RegistrationValidationTest {
         @Test
         public void testRegistrationFailsWhenCardNumIsNull() {
                 RegistrationRequest request = new RegistrationRequest(
-                                "noageuser", "passWord123", "question", "answer", "noage@test.com", "12345", 18, null);
+                                "noageuser", "passWord123", "question", "answer", "noage@test.com", "12345", 18, null, "34000");
 
                 HttpHeaders headers = new HttpHeaders();
                 headers.setContentType(MediaType.APPLICATION_JSON);
@@ -80,7 +80,7 @@ public class RegistrationValidationTest {
         @Test
         public void testRegistrationSucceedsWhenAgeIs18OrOver() {
                 RegistrationRequest request = new RegistrationRequest(
-                                "AdultUser1", "passWord123", "question", "answer", "adult@test.com", "12345", 19, "1234567890123456");
+                                "AdultUser1", "passWord123", "question", "answer", "adult@test.com", "12345", 19, "1234567890123456", "34000");
 
                 HttpHeaders headers = new HttpHeaders();
                 headers.setContentType(MediaType.APPLICATION_JSON);

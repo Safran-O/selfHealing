@@ -1,3 +1,11 @@
-username,password,securityQuestion,securityAnswer,email,phoneNumber,age
-testuser_1782905065263,secret123,What is the capital of Turkey?,Ankara,dummy_email,dummy_phoneNumber,123
-AdultUser1,passWord123,question,answer,adult@test.com,12345,19,1234567890123456
+username,password,securityQuestion,securityAnswer,email,phoneNumber,age,cardNumber,postalCode
+TestUser_1782905065263,SecRet123,What is the capital of Turkey?,Ankara,testuser1@example.com,dummy_phoneNumber,123,1234567890123456,34000
+AdultUser1,passWord123,question,answer,adult@test.com,12345,19,1234567890123456,34000
+Testuser1,secRet123,What is the capital of Turkey?,Ankara,testuser2@example.com,555-5555,123,1234567890123456,34000
+AdultUser1,passWord123,question,answer,adult@test.com,12345,19,1234567890123456,34000
+Testuser_1784891230076,secRet123,What is the capital of Turkey?,Ankara,,,123,1234567890123456,34000
+Testuser_1784891235594,secRet123,What is the capital of Turkey?,Ankara,,,123,1234567890123456,34000
+Testuser_1784891259270,secRet123,What is the capital of Turkey?,Ankara,,,123,1234567890123456,34000
+AdultUser1,passWord123,question,answer,adult@test.com,12345,19,1234567890123456,34000
+Testuser_1784891274554,secRet123,What is the capital of Turkey?,Ankara,,,123,1234567890123456,34000
+Testuser_1784892067200,secRet123,What is the capital of Turkey?,Ankara,,,123,1234567890123456,34000

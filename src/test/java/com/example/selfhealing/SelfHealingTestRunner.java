@@ -87,20 +87,20 @@ public class SelfHealingTestRunner {
             if (name.toLowerCase().contains("password"))
                 return "secRet123";
             if (name.toLowerCase().contains("user"))
-                return "testuser_" + System.currentTimeMillis();
+                return "Testuser_" + System.currentTimeMillis();
             if (name.toLowerCase().contains("question"))
                 return "What is the capital of Turkey?";
             if (name.toLowerCase().contains("answer"))
                 return "Ankara";
-            // if (name.toLowerCase().contains("card") ||
-            // name.toLowerCase().contains("kart")) return "1234567890123456";
-            // return "dummy_" + name;
+            if (name.toLowerCase().contains("card") || name.toLowerCase().contains("kart"))
+                return "1234567890123456";
+            if (name.toLowerCase().contains("postal") || name.toLowerCase().contains("post"))
+                return "34000";
         }
         if ("integer".equals(type) || "number".equals(type))
             return 123;
         if ("boolean".equals(type))
             return true;
-        // return "data";
         return null;
     }
 

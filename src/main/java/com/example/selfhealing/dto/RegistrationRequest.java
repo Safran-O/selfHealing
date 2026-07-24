@@ -25,9 +25,13 @@ public class RegistrationRequest {
     @Pattern(regexp = "\\d{16}", message = "Card number must be exactly 16 digits")
     private String cardNumber;
 
+    @NotBlank(message = "Postal code is required")
+    @Pattern(regexp = "^\\d{5}$", message = "Postal code must be exactly 5 digits")
+    private String postalCode;
+
     public RegistrationRequest() {}
 
-    public RegistrationRequest(String username, String password, String securityQuestion, String securityAnswer, String email, String phoneNumber, Integer age, String cardNumber) {
+    public RegistrationRequest(String username, String password, String securityQuestion, String securityAnswer, String email, String phoneNumber, Integer age, String cardNumber, String postalCode) {
         this.username = username;
         this.password = password;
         this.securityQuestion = securityQuestion;
@@ -36,6 +40,7 @@ public class RegistrationRequest {
         this.phoneNumber = phoneNumber;
         this.age = age;
         this.cardNumber = cardNumber;
+        this.postalCode = postalCode;
     }
 
     public String getUsername() { return username; }
@@ -61,5 +66,8 @@ public class RegistrationRequest {
 
     public String getCardNumber() { return cardNumber; }
     public void setCardNumber(String cardNumber) { this.cardNumber = cardNumber; }
+
+    public String getPostalCode() { return postalCode; }
+    public void setPostalCode(String postalCode) { this.postalCode = postalCode; }
 }
 
